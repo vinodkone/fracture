@@ -1,3 +1,5 @@
+jest.mock('@/lib/supabase');
+
 import {
   getMembers,
   createMember,
